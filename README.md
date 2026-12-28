@@ -62,4 +62,4 @@ Une commande a changé, une explication est fausse, un sujet manque ? [Ouvrez un
 
 Texte et schémas sous licence [Creative Commons Attribution 4.0](LICENSE) : vous pouvez les copier, les adapter et les republier, y compris pour un usage commercial, en citant la source. Les commandes et extraits de configuration viennent de Hermes Agent, sous licence MIT.
 
-Maintenu par [Taskaway](https://www.taskaway.fr).
+Maintenu par [Taskaway](https://www.taskaway.fr), agence IA à Rouen. Pour l'installer dans votre entreprise : [Hermes Agent, mis en place chez vous](https://www.taskaway.fr/hermes-agent).

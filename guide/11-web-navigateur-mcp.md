@@ -105,17 +105,15 @@ MCP (Model Context Protocol) est un standard qui permet de brancher à l'agent d
 Commandes documentées :
 
 ```bash
-hermes mcp                   # sélecteur interactif du catalogue (par défaut)
-hermes mcp catalog           # liste simple des serveurs approuvés
-hermes mcp install deepwiki  # installer un serveur du catalogue par son nom
 hermes mcp list              # serveurs configurés
 hermes mcp test <nom>        # tester la connexion
+hermes mcp add deepwiki --url https://mcp.deepwiki.com/mcp    # exemple de la doc : un serveur distant
 hermes mcp add <nom> --url <adresse>                          # serveur distant
 hermes mcp add <nom> --command npx --args <arguments>         # serveur local
 hermes mcp remove <nom>
 ```
 
-(`--args` doit être la dernière option de `hermes mcp add`. Vérifiez avec `hermes mcp add --help`.) Autre méthode : écrire le serveur dans `~/.hermes/config.yaml`, sous `mcp_servers`.
+Le catalogue de serveurs a disparu des versions récentes : on ajoute chaque serveur par son adresse ou sa commande. (`--args` doit être la dernière option de `hermes mcp add`. Vérifiez avec `hermes mcp add --help`.) Autre méthode : écrire le serveur dans `~/.hermes/config.yaml`, sous `mcp_servers`.
 
 ```yaml
 mcp_servers:

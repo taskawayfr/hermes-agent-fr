@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Décembre 2026
+
+- Chapitre 11 : le catalogue de serveurs MCP n'existe plus dans les versions récentes de Hermes. On ajoute un serveur avec `hermes mcp add`.
+
 ## 1.0.0 (octobre 2026)
 
 Première version publique.
